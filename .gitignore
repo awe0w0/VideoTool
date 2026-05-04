@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local outputs and downloaded tools
+out/
+tools/
+samples/*.mp4
+
+# Android build and generated assets
+android/build/
+android/device-test/
+android/assets/*.mp4
+*.apk
+*.idsig
+
+# Local editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
